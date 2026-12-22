@@ -157,7 +157,7 @@ Hand-copied names sometimes broke a word in two (`LIMI TED`), and HMRC writes in
 
 As a check on the hand reading, I re-checked 6 "not found" answers for large, established organisations (two universities, Stryker UK, Steris, Radiometer, Mauser UK), where a dead number is surprising. All 6 were "not found" again: the spend files carry numbers that were cancelled since, not reading errors.
 
-The 42 automated answers are kept because they are HMRC's real answers, and they are marked by their timestamps in `data/work.db`. A production build must use API v2 under an approved organisation.
+The 42 automated answers are kept because they are HMRC's real answers. All 287 answers are in `evidence/hmrc_checks.csv`, with a `method` column (`manual` / `script`); for manual rows the timestamp is when the sheet was imported. A production build must use API v2 under an approved organisation.
 
 ### 2.5 What these numbers do not capture
 
@@ -283,7 +283,7 @@ src/sample.py       samples A, B and the audit sample
 src/hmrc.py         blind manual-verification sheet
 src/evaluate.py     every number in this document
 src/countries.py    beyond the UK
-evidence/           results.txt, Common Crawl samples, list of spend datasets, country table
+evidence/           results.txt, hmrc_checks.csv (every HMRC answer), Common Crawl samples, list of spend datasets, country table
 ```
 
 AI tools helped me write code and text. The decisions are mine and I can explain each of them, including the abandoned ones:
