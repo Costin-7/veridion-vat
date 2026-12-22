@@ -155,6 +155,8 @@ I stopped the script, deleted it, and checked the remaining **245 numbers by han
 
 Hand-copied names sometimes broke a word in two (`LIMI TED`), and HMRC writes initials with spaces (`T L R LTD`). The comparison ignores spaces, which turned 4 false "wrong/group" results into confirmed ones.
 
+As a check on the hand reading, I re-checked 6 "not found" answers for large, established organisations (two universities, Stryker UK, Steris, Radiometer, Mauser UK), where a dead number is surprising. All 6 were "not found" again: the spend files carry numbers that were cancelled since, not reading errors.
+
 The 42 automated answers are kept because they are HMRC's real answers, and they are marked by their timestamps in `data/work.db`. A production build must use API v2 under an approved organisation.
 
 ### 2.5 What these numbers do not capture
