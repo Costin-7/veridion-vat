@@ -1,0 +1,386 @@
+{
+ "jobs": [
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568242.16/wet/CC-MAIN-20261115235740-20261116025740-00591.warc.wet.gz",
+   17332825
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568001.19/wet/CC-MAIN-20261114170629-20261114200629-00345.warc.wet.gz",
+   16039768
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567727.12/wet/CC-MAIN-20261113070939-20261113100939-00737.warc.wet.gz",
+   19716653
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958859940.78/wet/CC-MAIN-20261117095059-20261117125059-00790.warc.wet.gz",
+   37609584
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568860.18/wet/CC-MAIN-20261116060859-20261116090859-00532.warc.wet.gz",
+   16497071
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958863570.87/wet/CC-MAIN-20261118133153-20261118163153-00175.warc.wet.gz",
+   28200125
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958566771.27/wet/CC-MAIN-20261106152147-20261106182147-00559.warc.wet.gz",
+   38155821
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567567.44/wet/CC-MAIN-20261111180824-20261111210824-00266.warc.wet.gz",
+   46662596
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568618.24/wet/CC-MAIN-20261116030221-20261116060221-00722.warc.wet.gz",
+   10400347
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568001.19/wet/CC-MAIN-20261114170629-20261114200629-00299.warc.wet.gz",
+   16449530
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568231.61/wet/CC-MAIN-20261115205304-20261115235304-00259.warc.wet.gz",
+   35047451
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567499.60/wet/CC-MAIN-20261111055107-20261111085107-00297.warc.wet.gz",
+   21530374
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568081.17/wet/CC-MAIN-20261115083134-20261115113134-00937.warc.wet.gz",
+   5198285
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567408.73/wet/CC-MAIN-20261110112238-20261110142238-00133.warc.wet.gz",
+   6627822
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567717.34/wet/CC-MAIN-20261113010025-20261113040025-00210.warc.wet.gz",
+   47291386
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567688.53/wet/CC-MAIN-20261112215553-20261113005553-00787.warc.wet.gz",
+   29012548
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567408.73/wet/CC-MAIN-20261110112238-20261110142238-00323.warc.wet.gz",
+   3961349
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567333.54/wet/CC-MAIN-20261109165115-20261109195115-00158.warc.wet.gz",
+   45803975
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567207.72/wet/CC-MAIN-20261108101423-20261108131423-00104.warc.wet.gz",
+   45898837
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958865184.92/wet/CC-MAIN-20261119014828-20261119044828-00865.warc.wet.gz",
+   46299903
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568211.74/wet/CC-MAIN-20261115174628-20261115204628-00228.warc.wet.gz",
+   1284155
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958566979.14/wet/CC-MAIN-20261107003343-20261107033343-00740.warc.wet.gz",
+   36557174
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567439.42/wet/CC-MAIN-20261110173249-20261110203249-00798.warc.wet.gz",
+   27565859
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567567.44/wet/CC-MAIN-20261111180824-20261111210824-00149.warc.wet.gz",
+   17677945
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958863570.87/wet/CC-MAIN-20261118133153-20261118163153-00861.warc.wet.gz",
+   4162475
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958566849.41/wet/CC-MAIN-20261106182628-20261106212628-00120.warc.wet.gz",
+   35447327
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567119.8/wet/CC-MAIN-20261107124909-20261107154909-00874.warc.wet.gz",
+   4963431
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567485.77/wet/CC-MAIN-20261110234159-20261111024159-00550.warc.wet.gz",
+   18985530
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567860.40/wet/CC-MAIN-20261114014033-20261114044033-00648.warc.wet.gz",
+   24594674
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567439.42/wet/CC-MAIN-20261110173249-20261110203249-00353.warc.wet.gz",
+   44918903
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567332.4/wet/CC-MAIN-20261109134741-20261109164741-00601.warc.wet.gz",
+   25408727
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567538.56/wet/CC-MAIN-20261111150350-20261111180350-00427.warc.wet.gz",
+   12385238
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568027.13/wet/CC-MAIN-20261114231839-20261115021839-00968.warc.wet.gz",
+   18955593
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568063.2/wet/CC-MAIN-20261115052653-20261115082653-00972.warc.wet.gz",
+   29511251
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958854233.70/wet/CC-MAIN-20261116213416-20261117003416-00960.warc.wet.gz",
+   40194341
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958863250.71/wet/CC-MAIN-20261118041656-20261118071656-00886.warc.wet.gz",
+   49008995
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958566905.23/wet/CC-MAIN-20261106213008-20261107003008-00048.warc.wet.gz",
+   31281393
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567119.8/wet/CC-MAIN-20261107124909-20261107154909-00974.warc.wet.gz",
+   15698003
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567173.51/wet/CC-MAIN-20261108010334-20261108040334-00241.warc.wet.gz",
+   30384685
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567176.3/wet/CC-MAIN-20261108040710-20261108070710-00496.warc.wet.gz",
+   9014920
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567499.60/wet/CC-MAIN-20261111055107-20261111085107-00608.warc.wet.gz",
+   22668195
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958855894.80/wet/CC-MAIN-20261117034338-20261117064338-00171.warc.wet.gz",
+   10160838
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958855894.80/wet/CC-MAIN-20261117034338-20261117064338-00370.warc.wet.gz",
+   33335677
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958861373.64/wet/CC-MAIN-20261117220636-20261118010636-00185.warc.wet.gz",
+   19159923
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958863291.75/wet/CC-MAIN-20261118072231-20261118102231-00630.warc.wet.gz",
+   11275963
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567409.46/wet/CC-MAIN-20261110142716-20261110172716-00527.warc.wet.gz",
+   48039965
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567357.66/wet/CC-MAIN-20261109230128-20261110020128-00672.warc.wet.gz",
+   970405
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567216.59/wet/CC-MAIN-20261108162236-20261108192236-00711.warc.wet.gz",
+   13785871
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567176.3/wet/CC-MAIN-20261108040710-20261108070710-00102.warc.wet.gz",
+   26522583
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567860.40/wet/CC-MAIN-20261114014033-20261114044033-00444.warc.wet.gz",
+   12132376
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567449.7/wet/CC-MAIN-20261110203727-20261110233727-00591.warc.wet.gz",
+   30597531
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567582.38/wet/CC-MAIN-20261112001835-20261112031835-00750.warc.wet.gz",
+   44346971
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958566905.23/wet/CC-MAIN-20261106213008-20261107003008-00064.warc.wet.gz",
+   31206362
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567865.43/wet/CC-MAIN-20261114044513-20261114074513-00591.warc.wet.gz",
+   48826146
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568027.13/wet/CC-MAIN-20261114231839-20261115021839-00670.warc.wet.gz",
+   4457197
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568231.61/wet/CC-MAIN-20261115205304-20261115235304-00757.warc.wet.gz",
+   22787161
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567865.43/wet/CC-MAIN-20261114044513-20261114074513-00945.warc.wet.gz",
+   4685177
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567312.33/wet/CC-MAIN-20261109074037-20261109104037-00448.warc.wet.gz",
+   22311481
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958863250.71/wet/CC-MAIN-20261118041656-20261118071656-00663.warc.wet.gz",
+   3685933
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958863291.75/wet/CC-MAIN-20261118072231-20261118102231-00734.warc.wet.gz",
+   45721525
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958566979.14/wet/CC-MAIN-20261107003343-20261107033343-00225.warc.wet.gz",
+   12827881
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567254.58/wet/CC-MAIN-20261109013423-20261109043423-00929.warc.wet.gz",
+   30017800
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568063.2/wet/CC-MAIN-20261115052653-20261115082653-00552.warc.wet.gz",
+   23651253
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958864954.91/wet/CC-MAIN-20261118224453-20261119014453-00662.warc.wet.gz",
+   23516607
+  ]
+ ],
+ "result": {
+  "uk": {
+   "pages": 1146,
+   "with_vat_id": 19,
+   "per_1000": 16.6,
+   "example": "GB262484396",
+   "vies": null
+  },
+  "de": {
+   "pages": 2402,
+   "with_vat_id": 14,
+   "per_1000": 5.8,
+   "example": "DE328406210",
+   "vies": {
+    "valid": true,
+    "name_returned": false,
+    "error": "VALID"
+   }
+  },
+  "fr": {
+   "pages": 1140,
+   "with_vat_id": 7,
+   "per_1000": 6.1,
+   "example": "FR44532134186",
+   "vies": {
+    "valid": true,
+    "name_returned": true,
+    "error": "VALID"
+   }
+  },
+  "it": {
+   "pages": 1030,
+   "with_vat_id": 45,
+   "per_1000": 43.7,
+   "example": "IT01897290993",
+   "vies": {
+    "valid": true,
+    "name_returned": true,
+    "error": "VALID"
+   }
+  },
+  "es": {
+   "pages": 572,
+   "with_vat_id": 2,
+   "per_1000": 3.5,
+   "example": "ESB22612162",
+   "vies": {
+    "valid": true,
+    "name_returned": false,
+    "error": "VALID"
+   }
+  },
+  "nl": {
+   "pages": 812,
+   "with_vat_id": 41,
+   "per_1000": 50.5,
+   "example": "NL001574087B43",
+   "vies": {
+    "valid": true,
+    "name_returned": true,
+    "error": "VALID"
+   }
+  },
+  "pl": {
+   "pages": 1117,
+   "with_vat_id": 5,
+   "per_1000": 4.5,
+   "example": "PL9271794554",
+   "vies": {
+    "valid": true,
+    "name_returned": true,
+    "error": "VALID"
+   }
+  },
+  "ro": {
+   "pages": 381,
+   "with_vat_id": 32,
+   "per_1000": 84.0,
+   "example": "RO26590428",
+   "vies": {
+    "valid": true,
+    "name_returned": true,
+    "error": "VALID"
+   }
+  },
+  "se": {
+   "pages": 364,
+   "with_vat_id": 1,
+   "per_1000": 2.7,
+   "example": "SE202100297301",
+   "vies": {
+    "valid": true,
+    "name_returned": true,
+    "error": "VALID"
+   }
+  },
+  "be": {
+   "pages": 297,
+   "with_vat_id": 0,
+   "per_1000": 0.0,
+   "example": null,
+   "vies": null
+  },
+  "at": {
+   "pages": 282,
+   "with_vat_id": 4,
+   "per_1000": 14.2,
+   "example": "ATU39545907",
+   "vies": {
+    "valid": true,
+    "name_returned": true,
+    "error": "VALID"
+   }
+  },
+  "dk": {
+   "pages": 313,
+   "with_vat_id": 6,
+   "per_1000": 19.2,
+   "example": "DK41450665",
+   "vies": {
+    "valid": false,
+    "name_returned": false,
+    "error": "MS_MAX_CONCURRENT_REQ"
+   }
+  }
+ }
+}

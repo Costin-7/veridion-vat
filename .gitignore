@@ -1,0 +1,6 @@
+data/
+.venv/
+__pycache__/
+.env
+PROGRESS.md
+NOTITE_INTERVIU.md

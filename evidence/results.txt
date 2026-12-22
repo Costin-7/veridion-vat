@@ -1,0 +1,27 @@
+minority claims among scored links (dropped by the rule): 30
+
+PRECISION AUDIT (links as extracted, before HMRC)  pending: 240
+peppol, no rule: nothing checked
+peppol, minority claims dropped: nothing checked
+spend, no rule: nothing checked
+spend, minority claims dropped: nothing checked
+
+PRECISION ON THE SAMPLE LINKS (every link found for a sampled company, before HMRC)
+pending: 6
+peppol, no rule                    n= 11 confirmed= 10 group= 0 wrong= 0 dead= 1 | FP 9.1% (0.016, 0.377) | FP if group counts as wrong 9.1% (0.016, 0.377)
+peppol, minority claims dropped    n= 11 confirmed= 10 group= 0 wrong= 0 dead= 1 | FP 9.1% (0.016, 0.377) | FP if group counts as wrong 9.1% (0.016, 0.377)
+spend, no rule                     n= 31 confirmed= 23 group= 4 wrong= 1 dead= 3 | FP 12.9% (0.051, 0.289) | FP if group counts as wrong 25.8% (0.137, 0.432)
+spend, minority claims dropped     n= 28 confirmed= 21 group= 4 wrong= 1 dead= 2 | FP 10.7% (0.037, 0.272) | FP if group counts as wrong 25.0% (0.127, 0.434)
+web, no rule                       n=  9 confirmed=  5 group= 2 wrong= 1 dead= 1 | FP 22.2% (0.063, 0.547) | FP if group counts as wrong 44.4% (0.189, 0.733)
+web, minority claims dropped       n=  9 confirmed=  5 group= 2 wrong= 1 dead= 1 | FP 22.2% (0.063, 0.547) | FP if group counts as wrong 44.4% (0.189, 0.733)
+all sources, no rule               n= 51 confirmed= 38 group= 6 wrong= 2 dead= 5 | FP 13.7% (0.068, 0.257) | FP if group counts as wrong 25.5% (0.155, 0.389)
+all sources, minority claims dropped n= 48 confirmed= 36 group= 6 wrong= 2 dead= 4 | FP 12.5% (0.059, 0.247) | FP if group counts as wrong 25.0% (0.149, 0.388)
+
+AGREEMENT where two bulk sources both give a number for the same company
+peppol vs spend: 75 company pairs, same number in 66 (88.0%)
+
+COVERAGE (after HMRC)
+random    n=300 confirmed=2 (0.002, 0.024) group=1 by source: {'web': 2, 'peppol': 2}
+supplier  n=300 confirmed=25 (0.057, 0.12) group=5 by source: {'spend': 25, 'peppol': 8, 'web': 5}
+
+non-confirmed, to read by hand:

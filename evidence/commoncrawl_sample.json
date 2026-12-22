@@ -1,0 +1,506 @@
+{
+ "jobs": [
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567063.49/wet/CC-MAIN-20261107064056-20261107094056-00144.warc.wet.gz",
+   38135738
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958861100.98/wet/CC-MAIN-20261117190156-20261117220156-00853.warc.wet.gz",
+   2389570
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567121.50/wet/CC-MAIN-20261107155244-20261107185244-00276.warc.wet.gz",
+   20782644
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958861373.64/wet/CC-MAIN-20261117220636-20261118010636-00348.warc.wet.gz",
+   44235623
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567841.1/wet/CC-MAIN-20261113223554-20261114013554-00540.warc.wet.gz",
+   48180274
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568231.61/wet/CC-MAIN-20261115205304-20261115235304-00528.warc.wet.gz",
+   11131377
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567119.8/wet/CC-MAIN-20261107124909-20261107154909-00707.warc.wet.gz",
+   4752654
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567401.0/wet/CC-MAIN-20261110081408-20261110111408-00666.warc.wet.gz",
+   43078968
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567401.0/wet/CC-MAIN-20261110081408-20261110111408-00965.warc.wet.gz",
+   14883459
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567216.59/wet/CC-MAIN-20261108162236-20261108192236-00257.warc.wet.gz",
+   20984865
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958865184.92/wet/CC-MAIN-20261119014828-20261119044828-00273.warc.wet.gz",
+   48510220
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567088.65/wet/CC-MAIN-20261107094534-20261107124534-00130.warc.wet.gz",
+   42292577
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567333.54/wet/CC-MAIN-20261109165115-20261109195115-00502.warc.wet.gz",
+   10040523
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567449.7/wet/CC-MAIN-20261110203727-20261110233727-00718.warc.wet.gz",
+   40185894
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958857821.83/wet/CC-MAIN-20261117064820-20261117094820-00325.warc.wet.gz",
+   44226183
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958860461.96/wet/CC-MAIN-20261117125438-20261117155438-00230.warc.wet.gz",
+   19890643
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568023.11/wet/CC-MAIN-20261114201204-20261114231204-00974.warc.wet.gz",
+   9691594
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568063.2/wet/CC-MAIN-20261115052653-20261115082653-00376.warc.wet.gz",
+   6887177
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567364.76/wet/CC-MAIN-20261110020654-20261110050654-00498.warc.wet.gz",
+   5450867
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958852746.94/wet/CC-MAIN-20261116182936-20261116212936-00719.warc.wet.gz",
+   33370178
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567204.57/wet/CC-MAIN-20261108071046-20261108101046-00053.warc.wet.gz",
+   29442238
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567251.63/wet/CC-MAIN-20261108222949-20261109012949-00541.warc.wet.gz",
+   17648638
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568027.13/wet/CC-MAIN-20261114231839-20261115021839-00985.warc.wet.gz",
+   25139663
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567839.88/wet/CC-MAIN-20261113193015-20261113223015-00073.warc.wet.gz",
+   18576052
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958566849.41/wet/CC-MAIN-20261106182628-20261106212628-00451.warc.wet.gz",
+   42565591
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958855848.82/wet/CC-MAIN-20261117003857-20261117033857-00005.warc.wet.gz",
+   18897161
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567717.34/wet/CC-MAIN-20261113010025-20261113040025-00399.warc.wet.gz",
+   11909544
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568027.13/wet/CC-MAIN-20261114231839-20261115021839-00807.warc.wet.gz",
+   47717068
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567485.77/wet/CC-MAIN-20261110234159-20261111024159-00877.warc.wet.gz",
+   41885763
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567332.4/wet/CC-MAIN-20261109134741-20261109164741-00539.warc.wet.gz",
+   49594743
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958860579.85/wet/CC-MAIN-20261117155813-20261117185813-00513.warc.wet.gz",
+   20807619
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567121.50/wet/CC-MAIN-20261107155244-20261107185244-00528.warc.wet.gz",
+   46892057
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567315.47/wet/CC-MAIN-20261109104407-20261109134407-00259.warc.wet.gz",
+   25939335
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567831.6/wet/CC-MAIN-20261113162338-20261113192338-00341.warc.wet.gz",
+   28052565
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567332.4/wet/CC-MAIN-20261109134741-20261109164741-00431.warc.wet.gz",
+   36431169
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958860579.85/wet/CC-MAIN-20261117155813-20261117185813-00776.warc.wet.gz",
+   38216015
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568860.18/wet/CC-MAIN-20261116060859-20261116090859-00093.warc.wet.gz",
+   32316611
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567727.12/wet/CC-MAIN-20261113070939-20261113100939-00337.warc.wet.gz",
+   40435166
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568063.2/wet/CC-MAIN-20261115052653-20261115082653-00709.warc.wet.gz",
+   11656686
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958860579.85/wet/CC-MAIN-20261117155813-20261117185813-00793.warc.wet.gz",
+   45699685
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567251.63/wet/CC-MAIN-20261108222949-20261109012949-00268.warc.wet.gz",
+   11648171
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568081.17/wet/CC-MAIN-20261115083134-20261115113134-00169.warc.wet.gz",
+   28521902
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958862556.68/wet/CC-MAIN-20261118011213-20261118041213-00890.warc.wet.gz",
+   25208241
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567384.30/wet/CC-MAIN-20261110051035-20261110081035-00826.warc.wet.gz",
+   37122604
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958568618.24/wet/CC-MAIN-20261116030221-20261116060221-00450.warc.wet.gz",
+   42794532
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958863987.97/wet/CC-MAIN-20261118163634-20261118193634-00781.warc.wet.gz",
+   37572185
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958567401.0/wet/CC-MAIN-20261110081408-20261110111408-00520.warc.wet.gz",
+   6316992
+  ],
+  [
+   "crawl-data/CC-MAIN-2026-47/segments/1793958566747.35/wet/CC-MAIN-20261106121738-20261106151738-00049.warc.wet.gz",
+   3288911
+  ]
+ ],
+ "vats": {
+  "496528691": "uklintels.com",
+  "631257754": "www.devonshire-motors.co.uk",
+  "842988772": "www.drinksdirect.com",
+  "244418513": "www.egypt-uncovered.com",
+  "915755896": "www.footlooseshoes.co.uk",
+  "305117545": "designbundles.net",
+  "762800828": "www.bearingboys.co.uk",
+  "834373719": "www.brickweb.us",
+  "345001838": "www.cateringcentre.co.uk",
+  "893037212": "www.cathedralestates.co.uk",
+  "361508661": "experientiallearning.org",
+  "816095918": "www.absolutemusic.co.uk",
+  "311795995": "www.airstudios.com",
+  "518170654": "www.beam.uk.net",
+  "846266210": "www.books2door.com",
+  "125446033": "www.businesswest.co.uk",
+  "738166610": "www.caterfix.com",
+  "440163629": "carnivalinternet.co.uk",
+  "101877526": "creativecraftingworld.co.uk",
+  "349702873": "dev.veterinary-practice.com",
+  "854331335": "www.airtoolservices.co.uk",
+  "988928038": "www.alphajobs.net",
+  "425417214": "www.blossomcofloraldesign.co.uk",
+  "332620632": "www.bsperio.org.uk",
+  "157241864": "www.cambion.com",
+  "826436618": "www.computerminds.co.uk",
+  "431867540": "www.continentalcaravans.co.uk",
+  "315326821": "www.distillersofsurrey.co.uk",
+  "696600409": "www.easycaresolutions.co.uk",
+  "830364058": "www.econocom.co.uk",
+  "429820536": "www.econocom.co.uk",
+  "776341117": "www.ergomobility.co.uk",
+  "592950700": "information-compliance.ed.ac.uk",
+  "394515473": "crossthelimits.co.uk",
+  "647474016": "denmanltd.co.uk",
+  "694985848": "avidhifi.com",
+  "979249945": "brandft.co.uk",
+  "341061250": "camperselect.co.uk",
+  "377891783": "cat.org.uk",
+  "157940286": "billetto.co.uk",
+  "813019760": "jfcsports.co.uk",
+  "278066179": "metroguard.co.uk",
+  "842046742": "mrmobileuk.com",
+  "478768220": "ordifydirect.com",
+  "109343233": "industriallaundryservices.co.uk",
+  "128986071": "www.altusscience.com",
+  "210551810": "www.annsummers.com",
+  "374428381": "www.aosrealmsofruin.com",
+  "205647222": "www.ate.enterprises",
+  "899372551": "www.axcoinfo.com",
+  "486848130": "www.box3motorsport.com",
+  "560428550": "halle.co.uk",
+  "400120192": "hirefleet.co.uk",
+  "297444123": "hrngroup.co.uk",
+  "434320627": "edek.co.uk",
+  "201837828": "educationdestination.co.uk",
+  "319054316": "etfoundation.co.uk",
+  "365704191": "fantasticane.com",
+  "574171535": "www.evolvehousing.org.uk",
+  "358755213": "www.exploreworldwide.com",
+  "695548379": "www.expressvehiclecontracts.co.uk",
+  "638287602": "www.fantasie.com",
+  "626613543": "www.glaziersbrynmawr.co.uk",
+  "385898712": "www.baboochecalligraphy.com",
+  "525310722": "www.blissbooth.co.uk",
+  "424170232": "www.handmadebosses.com",
+  "360550420": "www.happydesigner.co.uk",
+  "686375485": "www.hobsonfarming.co.uk",
+  "245895463": "www.ironmanager.academy",
+  "423036045": "luxeposterco.store",
+  "487823301": "www.fbrt.org.uk",
+  "256913091": "www.happylittlesoles.co.uk",
+  "342023408": "www.healthcare-management.uk",
+  "132840238": "www.heamar.co.uk",
+  "276318484": "www.howardbankscars.co.uk",
+  "852761903": "marketplaceamp.com",
+  "363768321": "martinez.co.uk",
+  "277968287": "nickollsandperks.com",
+  "799526263": "oxil.uk",
+  "880984866": "parts4taillifts.com",
+  "230615445": "phototitles.uk",
+  "232467221": "spyro-soft.com",
+  "156324319": "tecliaison.co.uk",
+  "385765934": "uk.drpen.co",
+  "267276962": "ukdirectormagazines.co.uk",
+  "687902388": "www.allcarpartsfast.co.uk",
+  "766436989": "www.aquafax.co.uk",
+  "190742207": "select-windows.com",
+  "462534102": "spaero.co.uk",
+  "515213921": "thtreeservices.co.uk",
+  "569831884": "www.accessdisplays.co.uk",
+  "500031042": "www.acsilver.co.uk",
+  "236884079": "www.angelicdiamonds.com",
+  "744036840": "www.booksellers.org.uk",
+  "140138454": "www.chemist-4-u.com",
+  "238771435": "www.cla.org.uk",
+  "254820016": "creativelocation.co.uk",
+  "794234703": "creativevisionpromotions.co.uk",
+  "303812145": "dronesaferegister.org.uk",
+  "470431513": "www.essenzaescapes.com",
+  "476083568": "www.gumtree.com",
+  "337676227": "www.ie-uk.com",
+  "347344491": "estatio.uk",
+  "336942382": "nanoporetech.com",
+  "291426400": "www.accipio.com",
+  "720079461": "www.agencyexpress.co.uk",
+  "317073280": "www.baxtersonline.co.uk",
+  "500135907": "www.bioquote.com",
+  "123622643": "www.briggsbits.co.uk",
+  "461655287": "www.buildabrand.org.uk",
+  "234458014": "www.cardiff-carsales.co.uk",
+  "158359573": "www.designerglassesboutique.co.uk",
+  "710648159": "www.academymusicgroup.com",
+  "831408843": "www.alexanders-direct.co.uk",
+  "268296752": "www.aspects-holidays.co.uk",
+  "394162244": "www.atitankhire.co.uk",
+  "165072221": "www.balfesbikes.co.uk",
+  "325317129": "apexdoma.com",
+  "995660954": "avondale.co.uk",
+  "105582583": "bellecoaches.co.uk",
+  "431648010": "captaincreps.com",
+  "675404623": "analoxgroup.com"
+ },
+ "pairs": {
+  "345001838": [
+   "12355412",
+   "https://www.cateringcentre.co.uk/product-category/menus-and-bill-presenters/bill-presenters/"
+  ],
+  "893037212": [
+   "SC435676",
+   "https://www.cathedralestates.co.uk/property-for-sale/character-property/any-bed/strathyre"
+  ],
+  "816095918": [
+   "04827522",
+   "https://www.absolutemusic.co.uk/citronic-generic-padded-speaker-12-inch-transit-bags.html"
+  ],
+  "846266210": [
+   "05060595",
+   "https://www.books2door.com/products/fall-away-series-by-penelope-douglas-4-books-collection-set-fiction-paperback-copy"
+  ],
+  "440163629": [
+   "14416796",
+   "https://carnivalinternet.co.uk/stories/"
+  ],
+  "854331335": [
+   "05245075",
+   "https://www.airtoolservices.co.uk/about/"
+  ],
+  "157241864": [
+   "00703283",
+   "https://www.cambion.com/products/553-3635-16"
+  ],
+  "826436618": [
+   "04935621",
+   "https://www.computerminds.co.uk/articles/decade-drupal"
+  ],
+  "431867540": [
+   "02233597",
+   "https://www.continentalcaravans.co.uk/vehicle/used-rollerteam-zefiro-675-motorhome-uc6046"
+  ],
+  "696600409": [
+   "03364068",
+   "https://www.easycaresolutions.co.uk/tena-wash-cream-150ml-1/"
+  ],
+  "592950700": [
+   "SC005336",
+   "https://information-compliance.ed.ac.uk/freedom-information/published-information/health-and-safety/annual-reports"
+  ],
+  "394515473": [
+   "12988634",
+   "https://crossthelimits.co.uk/dragon-pharma-venom-pre-workout/"
+  ],
+  "278066179": [
+   "05229747",
+   "https://metroguard.co.uk/"
+  ],
+  "478768220": [
+   "15890206",
+   "https://ordifydirect.com/products/homcom-console-table-modern-sofa-side-desk-with-storage-shelves-drawers-for-living-room-entryway-bedroom-white"
+  ],
+  "128986071": [
+   "07832730",
+   "https://www.altusscience.com/cofa/a-2532604-37-batch-1-a-4055-060-0-750-mg-l-c-from-nist-sucrose-14-12-2026/"
+  ],
+  "374428381": [
+   "02892559",
+   "https://www.aosrealmsofruin.com/"
+  ],
+  "205647222": [
+   "09423254",
+   "https://www.ate.enterprises/tag/value/"
+  ],
+  "899372551": [
+   "03073807",
+   "https://www.axcoinfo.com/accessibility-statement/"
+  ],
+  "400120192": [
+   "12563359",
+   "https://hirefleet.co.uk/serviced-areas-towns/van-hire-dinnington"
+  ],
+  "297444123": [
+   "SC072669",
+   "https://hrngroup.co.uk/shop/assy-filterfuel-ku-1c01143016/"
+  ],
+  "434320627": [
+   "14610853",
+   "https://edek.co.uk/doors/aluminium-doors/aluminium-doors-northampton/"
+  ],
+  "201837828": [
+   "09028634",
+   "https://educationdestination.co.uk/teaching-resources/KS2U-english/V104182-Calling-Relentless-Researchers-Questioning-for-Information-at-the-Donkey-Sanctuary"
+  ],
+  "319054316": [
+   "08540597",
+   "https://etfoundation.co.uk/learning-library/?c_name=introducing+leadership&limit=15&resultsview=uncompressed&newsearch=1"
+  ],
+  "358755213": [
+   "01577018",
+   "https://www.exploreworldwide.com/destinations/south-america/galapagos/boats"
+  ],
+  "626613543": [
+   "11955942",
+   "https://www.glaziersbrynmawr.co.uk/"
+  ],
+  "385898712": [
+   "10773488",
+   "https://www.baboochecalligraphy.com/tag/letterpress-wedding-invitations/"
+  ],
+  "424170232": [
+   "13609442",
+   "https://www.handmadebosses.com/freeresources"
+  ],
+  "256913091": [
+   "10509480",
+   "https://www.happylittlesoles.co.uk/products/woly-fun-and-fresh-insole"
+  ],
+  "852761903": [
+   "05104409",
+   "https://marketplaceamp.com/blog/top-5-marketplace-takeaways-of-the-week-6/"
+  ],
+  "230615445": [
+   "06032724",
+   "https://phototitles.uk/book/2614"
+  ],
+  "232467221": [
+   "09952842",
+   "https://spyro-soft.com/case/cloudcall-case-study"
+  ],
+  "267276962": [
+   "11819988",
+   "https://ukdirectormagazines.co.uk/lead-interview-mark-nicholas-mbe-dl/"
+  ],
+  "190742207": [
+   "08268569",
+   "https://select-windows.com/fascias-soffits-guttering-preston/2006-08-03-16-32-43-1030x772/"
+  ],
+  "462534102": [
+   "15482090",
+   "https://spaero.co.uk/product/the-boeing-company-161t1000-701/"
+  ],
+  "515213921": [
+   "10554240",
+   "https://thtreeservices.co.uk/dead-wood-pruning/stock/"
+  ],
+  "569831884": [
+   "02528447",
+   "https://www.accessdisplays.co.uk/exhibition-calendar/list/?tribe-bar-date=2026-04-29"
+  ],
+  "500031042": [
+   "09502533",
+   "https://www.acsilver.co.uk/shop/pc/Antique-1-80ct-Emerald-and-Diamond-Trilogy-Engagement-Ring-p20426.htm"
+  ],
+  "254820016": [
+   "08898727",
+   "https://creativelocation.co.uk/walnut/0c5a7441modern-home-creative-locationjpg/"
+  ],
+  "470431513": [
+   "13088962",
+   "https://www.essenzaescapes.com/villas-chalets/villa-cova-sardinia"
+  ],
+  "476083568": [
+   "03934849",
+   "https://www.gumtree.com/p/commercial-property-to-rent/2-bed-room-house-for-rent-webster-st-derby/1803743025"
+  ],
+  "337676227": [
+   "05024679",
+   "https://www.ie-uk.com/case-study-west-village-leeds"
+  ],
+  "347344491": [
+   "08469710",
+   "https://estatio.uk/blog/why-modern-homes-are-losing-their-homely-charm"
+  ],
+  "268296752": [
+   "08170265",
+   "https://www.aspects-holidays.co.uk/advRes.aspx?year=2028&code=4033"
+  ],
+  "394162244": [
+   "01766265",
+   "https://www.atitankhire.co.uk/modern-slavery-statement/"
+  ],
+  "325317129": [
+   "11573613",
+   "https://apexdoma.com/solar-advice/categories/industry-insights/"
+  ],
+  "431648010": [
+   "14372570",
+   "https://captaincreps.com/brands/nike/air-max-1/"
+  ]
+ }
+}
