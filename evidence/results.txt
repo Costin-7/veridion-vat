@@ -1,27 +1,75 @@
 minority claims among scored links (dropped by the rule): 30
 
-PRECISION AUDIT (links as extracted, before HMRC)  pending: 240
-peppol, no rule: nothing checked
-peppol, minority claims dropped: nothing checked
-spend, no rule: nothing checked
-spend, minority claims dropped: nothing checked
+PRECISION AUDIT (links as extracted, before HMRC)  pending: 0
+peppol, no rule                    n=120 confirmed=113 group= 0 wrong= 0 dead= 7 | FP 5.8% (0.029, 0.116) | FP if group counts as wrong 5.8% (0.029, 0.116)
+peppol, minority claims dropped    n=120 confirmed=113 group= 0 wrong= 0 dead= 7 | FP 5.8% (0.029, 0.116) | FP if group counts as wrong 5.8% (0.029, 0.116)
+spend, no rule                     n=120 confirmed= 79 group= 9 wrong=10 dead=22 | FP 26.7% (0.196, 0.352) | FP if group counts as wrong 34.2% (0.263, 0.43)
+spend, minority claims dropped     n=106 confirmed= 72 group= 7 wrong= 6 dead=21 | FP 25.5% (0.181, 0.345) | FP if group counts as wrong 32.1% (0.24, 0.415)
 
 PRECISION ON THE SAMPLE LINKS (every link found for a sampled company, before HMRC)
-pending: 6
-peppol, no rule                    n= 11 confirmed= 10 group= 0 wrong= 0 dead= 1 | FP 9.1% (0.016, 0.377) | FP if group counts as wrong 9.1% (0.016, 0.377)
-peppol, minority claims dropped    n= 11 confirmed= 10 group= 0 wrong= 0 dead= 1 | FP 9.1% (0.016, 0.377) | FP if group counts as wrong 9.1% (0.016, 0.377)
-spend, no rule                     n= 31 confirmed= 23 group= 4 wrong= 1 dead= 3 | FP 12.9% (0.051, 0.289) | FP if group counts as wrong 25.8% (0.137, 0.432)
-spend, minority claims dropped     n= 28 confirmed= 21 group= 4 wrong= 1 dead= 2 | FP 10.7% (0.037, 0.272) | FP if group counts as wrong 25.0% (0.127, 0.434)
-web, no rule                       n=  9 confirmed=  5 group= 2 wrong= 1 dead= 1 | FP 22.2% (0.063, 0.547) | FP if group counts as wrong 44.4% (0.189, 0.733)
-web, minority claims dropped       n=  9 confirmed=  5 group= 2 wrong= 1 dead= 1 | FP 22.2% (0.063, 0.547) | FP if group counts as wrong 44.4% (0.189, 0.733)
-all sources, no rule               n= 51 confirmed= 38 group= 6 wrong= 2 dead= 5 | FP 13.7% (0.068, 0.257) | FP if group counts as wrong 25.5% (0.155, 0.389)
-all sources, minority claims dropped n= 48 confirmed= 36 group= 6 wrong= 2 dead= 4 | FP 12.5% (0.059, 0.247) | FP if group counts as wrong 25.0% (0.149, 0.388)
+pending: 0
+peppol, no rule                    n= 12 confirmed= 10 group= 0 wrong= 0 dead= 2 | FP 16.7% (0.047, 0.448) | FP if group counts as wrong 16.7% (0.047, 0.448)
+peppol, minority claims dropped    n= 12 confirmed= 10 group= 0 wrong= 0 dead= 2 | FP 16.7% (0.047, 0.448) | FP if group counts as wrong 16.7% (0.047, 0.448)
+spend, no rule                     n= 36 confirmed= 25 group= 6 wrong= 2 dead= 3 | FP 13.9% (0.061, 0.287) | FP if group counts as wrong 30.6% (0.18, 0.469)
+spend, minority claims dropped     n= 31 confirmed= 23 group= 5 wrong= 1 dead= 2 | FP 9.7% (0.033, 0.249) | FP if group counts as wrong 25.8% (0.137, 0.432)
+web, no rule                       n= 15 confirmed=  9 group= 3 wrong= 2 dead= 1 | FP 20.0% (0.07, 0.452) | FP if group counts as wrong 40.0% (0.198, 0.643)
+web, minority claims dropped       n= 15 confirmed=  9 group= 3 wrong= 2 dead= 1 | FP 20.0% (0.07, 0.452) | FP if group counts as wrong 40.0% (0.198, 0.643)
+all sources, no rule               n= 63 confirmed= 44 group= 9 wrong= 4 dead= 6 | FP 15.9% (0.089, 0.268) | FP if group counts as wrong 30.2% (0.202, 0.424)
+all sources, minority claims dropped n= 58 confirmed= 42 group= 8 wrong= 3 dead= 5 | FP 13.8% (0.072, 0.249) | FP if group counts as wrong 27.6% (0.178, 0.402)
 
 AGREEMENT where two bulk sources both give a number for the same company
 peppol vs spend: 75 company pairs, same number in 66 (88.0%)
 
 COVERAGE (after HMRC)
 random    n=300 confirmed=2 (0.002, 0.024) group=1 by source: {'web': 2, 'peppol': 2}
-supplier  n=300 confirmed=25 (0.057, 0.12) group=5 by source: {'spend': 25, 'peppol': 8, 'web': 5}
+supplier  n=300 confirmed=30 (0.071, 0.139) group=7 by source: {'spend': 28, 'web': 10, 'peppol': 8}
 
 non-confirmed, to read by hand:
+  dead peppol  | RECRUITMENT MERGERS LIMITED | 242510544 None
+  dead peppol  | JOTEC UK LTD | 883442210 None
+  dead peppol  | ACTIVE BIRTHDAY HIRE LIMITED | 445205612 None
+  dead peppol  | DECOY DEVELOPMENTS LTD | 354184986 None
+  dead peppol  | THE REDWELL ARKHOLME LTD | 392491862 None
+  dead peppol  | SOUTH WEST MARINES (BRISTOL) LIMITED | 924463913 None
+  dead peppol  | RO DRIVERS LTD | 197740758 None
+  group spend  | SEVERN TRENT WATER LIMITED | 486985565 SEVERN-TRENT PLC
+  dead spend  | THREEFOLD AGENCY LTD | 254145910 None
+  dead spend  | CRANFIELD UNIVERSITY | 608509046 None
+  dead spend  | THE UNIVERSITY OF BUCKINGHAM | 623925340 None
+  dead spend  | ENVIRONMENTAL SUSTAINABILITY ASSOCIATES LIMITED | 227444509 None
+  wrong spend minority | AMALGAMATED CONSTRUCTION LTD | 888847046 FOOD STANDARDS AGENCY
+  group spend minority | PRICEWATERHOUSECOOPERS LLP | 243823957 PRICEWATERHOUSECOOPERS SERVICES LIMITED
+  dead spend  | P.C.T.I. SOLUTIONS LIMITED | 698853945 None
+  wrong spend  | BUSINESS WATCH GUARDING LIMITED | 818299393 ROMAN ARCH LIMITED
+  dead spend  | DIGITAL HEALTHCARE LIMITED | 740875909 None
+  wrong spend  | REDFERN TRAVEL LIMITED | 708374133 CORPORATE TRAVEL MANAGEMENT (NORTH) LIMI TED
+  wrong spend minority | KANTAR UK LIMITED | 752772512 GENUS PLC
+  dead spend  | BELVIDERE LIFTS LTD | 594495387 None
+  dead spend  | MEDBANK HEALTHCARE SOLUTIONS LIMITED | 883901400 None
+  dead spend  | MAUSER UK LIMITED | 418929713 None
+  wrong spend  | INTEGRATED WATER SERVICES LIMITED | 834846794 SOUTH STAFFORDSHIRE PLC
+  dead spend  | HCL HEALTHCARE LIMITED | 839550010 None
+  wrong spend minority | LEASEPLAN UK LIMITED | 629280722 SOCIETE GENERALE
+  dead spend  | WATER RESEARCH CENTRE LIMITED | 527180453 None
+  wrong spend  | FIRST HAMPSHIRE & DORSET LIMITED | 464644528 FIRSTGROUP PLC
+  dead spend  | RADIOMETER LIMITED | 479658376 None
+  dead spend  | ANTHESIS (UK) LIMITED | 685888061 None
+  dead spend  | D.R.C. LOCUMS LIMITED | 755876182 None
+  group spend  | NIAB EMR | 100132207 NIAB
+  group spend minority | MITIE FM LIMITED | 527218256 INTERSERVE GROUP LIMITED IN LIQUIDATION
+  dead spend  | WARDELL ARMSTRONG LLP | 279025346 None
+  dead spend  | STRYKER UK LIMITED | 787438865 None
+  group spend  | MOREDUN RESEARCH INSTITUTE | 663823911 MOREDUN ANIMAL HEALTH LTD
+  dead spend  | STERIS SOLUTIONS LIMITED | 591982589 None
+  group spend  | SIEMENS HEALTHCARE DIAGNOSTICS LTD | 513326131 SIEMENS HEALTHCARE LIMITED
+  group spend  | Pulse | 676285493 PULSE HEALTHCARE LIMITED C/O ICS GROUP
+  group spend  | BLUE PRISM LIMITED | 241843906 BLUE PRISM GROUP LIMITED
+  dead spend  | BOND SOLON TRAINING LIMITED | 629390125 None
+  dead spend  | COLSON UK LIMITED | 643177046 None
+  dead spend  | ONTEX HEALTHCARE UK LIMITED | 654411746 None
+  group spend  | WILDFOWL AND WETLANDS TRUST (TRADING) LIMITED | 618368028 THE WILDFOWL & WETLANDS TRUST
+  dead spend minority | THE TECHNOLOGY STRATEGY BOARD | 618367325 None
+  wrong spend minority | BALFOUR BEATTY CIVILS LIMITED | 791788859 KPMG LLP
+  wrong spend  | CORONA ENERGY RETAIL 2 LIMITED | 577704800 MACQUARIE BANK LIMITED
+  wrong spend  | BIOMED CENTRAL LIMITED | 823826326 SPRINGER-VERLAG LONDON LIMITED
+  dead spend  | ECONOMIC RESEARCH SERVICES LIMITED | 932289804 None

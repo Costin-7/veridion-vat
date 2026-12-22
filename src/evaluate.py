@@ -51,7 +51,8 @@ def outcome(db, crn, vat):
         return "dead"
     owner = norm_name(row[1])
     names = [n for n, in db.execute("SELECT norm FROM company WHERE crn=? UNION SELECT norm FROM prev_name WHERE crn=?", (crn, crn))]
-    if owner in names:
+    # spaces ignored: HMRC writes initials as "T L R LTD" (we have TLR LTD) and hand-copied names can break a word
+    if owner.replace(" ", "") in [n.replace(" ", "") for n in names]:
         return "confirmed"
     return "group" if key(owner) in map(key, names) else "wrong"
 

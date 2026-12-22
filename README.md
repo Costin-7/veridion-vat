@@ -2,9 +2,10 @@
 
 **Short answer: partly, for the companies that matter most to the client, and not for the long tail.**
 
-- **Public-sector suppliers:** free, legal sources give an HMRC-confirmed VAT number for about **1 in 12** of them (8.3%, 95% CI 5.7–12.0%, 300 sampled).
+- **Public-sector suppliers:** free, legal sources give an HMRC-confirmed VAT number for about **1 in 10** of them (10.0%, 95% CI 7.1–13.9%, 300 sampled).
 - **Any live UK company:** the same sources reach only **1 in 150** of a random draw (0.7%, CI 0.2–2.4%).
-- **Accuracy:** before HMRC verification, about **1 in 8** numbers the pipeline links to a company is wrong or dead (12.5%, CI 5.9–24.7%, 48 links). Another 1 in 8 belongs to the company's VAT *group* rather than to the company itself.
+- **Accuracy:** before HMRC verification, about **1 in 7** numbers the pipeline links to a sampled company is wrong or dead (13.8%, CI 7.2–24.9%, 58 links). Another 1 in 7 belongs to the company's VAT *group* rather than to the company itself.
+- **The source matters more than anything else:** in a 240-link audit, Peppol links were wrong or dead **5.8%** of the time (CI 2.9–11.6%), spend-file links **26.7%** (CI 19.6–35.2%), mostly numbers HMRC no longer knows.
 
 So the HMRC check is not optional polish. It is the step that makes the data sellable.
 
@@ -107,24 +108,42 @@ The challenge warns that a sample of companies known to publish VAT numbers prov
 | Sample | Confirmed | Group number only | Sources contributing |
 |---|---|---|---|
 | A random (300) | **2 (0.7%, CI 0.2–2.4%)** | 1 | Peppol 2, web 2 |
-| B supplier (300) | **25 (8.3%, CI 5.7–12.0%)** | 5 | spend 25, Peppol 8, web 5 |
+| B supplier (300) | **30 (10.0%, CI 7.1–13.9%)** | 7 | spend 28, web 10, Peppol 8 |
 
 **Accuracy: links produced by the pipeline before HMRC, sample companies only**
 
 | Source | Links checked | Confirmed | Group | Wrong | Dead | False-positive rate (wrong + dead) | …if group counted as wrong |
 |---|---|---|---|---|---|---|---|
-| Peppol | 11 | 10 | 0 | 0 | 1 | 9.1% (1.6–37.7%) | 9.1% |
-| Spend files (rule on) | 28 | 21 | 4 | 1 | 2 | 10.7% (3.7–27.2%) | 25.0% |
-| Websites | 9 | 5 | 2 | 1 | 1 | 22.2% (6.3–54.7%) | 44.4% |
-| **All (rule on)** | **48** | **36** | **6** | **2** | **4** | **12.5% (5.9–24.7%)** | **25.0% (14.9–38.8%)** |
-| All (no rule) | 51 | 38 | 6 | 2 | 5 | 13.7% (6.8–25.7%) | 25.5% |
+| Peppol | 12 | 10 | 0 | 0 | 2 | 16.7% (4.7–44.8%) | 16.7% |
+| Spend files (rule on) | 31 | 23 | 5 | 1 | 2 | 9.7% (3.3–24.9%) | 25.8% |
+| Websites | 15 | 9 | 3 | 2 | 1 | 20.0% (7.0–45.2%) | 40.0% |
+| **All (rule on)** | **58** | **42** | **8** | **3** | **5** | **13.8% (7.2–24.9%)** | **27.6% (17.8–40.2%)** |
+| All (no rule) | 63 | 44 | 9 | 4 | 6 | 15.9% (8.9–26.8%) | 30.2% |
 
 How this was measured: every link the pipeline produced for the 600 sampled companies was checked on HMRC's public checker, and HMRC's registered name was compared with the Companies House name. The intervals are 95% Wilson intervals.
 
-The two wrong links:
+The three wrong links:
 
 - *XMA Ltd* → a number registered to *Westcoast Ltd*, from a spend file.
 - *J.P. Developers Ltd* → *Page & Page Group Ltd*, from a website. The site was proven to be J.P. Developers', but the number it showed is registered to a different company.
+- *Barnardo's* → *Barnardo Services Ltd*, from a website. The name suggests the charity's trading company, but the rule only accepts a shared first word, and I did not verify the ownership, so it stays counted as wrong.
+
+**Source audit: 120 random links from each bulk source** (`audit` table in `sample.py`, drawn from all links, not only sampled companies)
+
+The sample above has too few links per source to compare sources, so I checked 240 more links on HMRC, chosen at random before looking at any of them.
+
+| Source | Links checked | Confirmed | Group | Wrong | Dead | False-positive rate | …if group counted as wrong |
+|---|---|---|---|---|---|---|---|
+| Peppol | 120 | 113 | 0 | 0 | 7 | **5.8% (2.9–11.6%)** | 5.8% |
+| Spend files | 120 | 79 | 9 | 10 | 22 | **26.7% (19.6–35.2%)** | 34.2% |
+| Spend files, minority claims dropped | 106 | 72 | 7 | 6 | 21 | 25.5% (18.1–34.5%) | 32.1% |
+
+What this says:
+
+- **Peppol never gave a number registered to someone else.** All its errors are numbers HMRC no longer knows. That fits how Peppol works: a company registers its own number to receive e-invoices.
+- **Spend files are 4–5 times worse,** and most of their errors (22 of 32) are dead numbers: the files go back to 2010, so they record numbers that have since been cancelled.
+- **The minority-claim rule barely helps** (26.7% → 25.5%): it removes 4 of the 10 wrong links, but also 7 confirmed ones. A product should send contested numbers to review instead of dropping them.
+- **Several "wrong" spend links look like subsidiaries invoiced under a parent's number with a different name**, e.g. *First Hampshire & Dorset* → *FirstGroup Plc*, *BioMed Central* → *Springer-Verlag London*. I did not verify ownership, so they stay counted as wrong; the true error rate is a little lower.
 
 **Consistency without a reference:** where Peppol and the spend files both give a number for the same company (75 companies), they agree in **88%** of cases. Two independent sources agreeing is the cheapest signal of truth available at scale.
 
@@ -132,15 +151,17 @@ The two wrong links:
 
 The first 42 lookups were made by a script that submitted HMRC's public web form slowly (one every 4 s, then 10 s). HMRC answered `429 Too Many Requests` after about 35 lookups. Only after that did I read the Developer Hub terms, which say software must not *"automate or replicate HMRC online services… including screen scraping"*.
 
-I stopped the script, deleted it, and checked the remaining numbers **by hand** on gov.uk, using a blind sheet (`hmrc.py export`). The sheet shows only the number, not the company I expected, so the expectation could not colour the reading.
+I stopped the script, deleted it, and checked the remaining **245 numbers by hand** on gov.uk, using a blind sheet (`hmrc.py export`). The sheet shows only the number, not the company I expected, so the expectation could not colour the reading. Even by hand, HMRC answered `429` once when I went fast (about one lookup every 12 s), so I slowed down.
+
+Hand-copied names sometimes broke a word in two (`LIMI TED`), and HMRC writes initials with spaces (`T L R LTD`). The comparison ignores spaces, which turned 4 false "wrong/group" results into confirmed ones.
 
 The 42 automated answers are kept because they are HMRC's real answers, and they are marked by their timestamps in `data/work.db`. A production build must use API v2 under an approved organisation.
 
 ### 2.5 What these numbers do not capture
 
-- **Small samples.** 48 checked links give an interval of ±10 points. The direction is solid; the decimals are not.
+- **Small samples.** 58 checked sample links give an interval of about ±9 points. The 240-link audit is what makes the comparison between sources reliable; the decimals still are not.
 - **Coverage is limited by linking, not only by finding.** 5,138 Peppol names and 1,905 spend names matched no live company exactly: trading names, abbreviations ("Bytes", "Adare"), dissolved companies, councils and charities. Fuzzy matching would raise coverage, at a cost in accuracy that I did not measure.
-- **Stale numbers.** Spend files go back to 2010. One link dropped by the rule gave SoftwareOne the number that the spend files mostly attach to Comparex, which SoftwareOne absorbed; HMRC no longer knows it. I did not research why the other four numbers are dead.
+- **Stale numbers.** Spend files go back to 2010. One link dropped by the rule gave SoftwareOne the number that the spend files mostly attach to Comparex, which SoftwareOne absorbed; HMRC no longer knows it. I did not research why the other dead numbers are dead.
 - **Websites:** domain guessing finds a proven site for only 5% (A) to 27% (B) of companies. A real pipeline needs a domain source (see Part 3).
 - **Common Crawl numbers were found but not verified** on HMRC, so they are not counted in coverage.
 - **Not fetched:** 302 of 2,309 spend files, which servers refused.
@@ -159,7 +180,7 @@ The 42 automated answers are kept because they are HMRC's real answers, and they
 | **Domain discovery** | Replace domain guessing with a commercial firmographics or domain API, or with the domains Common Crawl already links to company numbers. | priced per lookup; the biggest variable cost |
 | **Annotation team** | Resolve group numbers (is the subsidiary in the VAT group?), ambiguous names and trading names. Label 1% of output each month to keep measuring accuracy. | dominant human cost; spend it only on the cases rules cannot decide |
 
-**Cost per company.** For the client's suppliers, bulk sources and HMRC cost almost nothing per company; the money goes into domain discovery and human review. A rough planning number is **a few pence per company**, plus review time for the ~1 in 8 cases that come out as group or contested. That is my estimate, not a measurement.
+**Cost per company.** For the client's suppliers, bulk sources and HMRC cost almost nothing per company; the money goes into domain discovery and human review. A rough planning number is **a few pence per company**, plus review time for the ~1 in 7 cases that come out as group or contested. That is my estimate, not a measurement.
 
 **What breaks first:**
 
